@@ -31,12 +31,28 @@ To build a model, I have considered the below hyperparameters.
 * **filter_size** - It refers to the dimensions of the filter/kernel in the ConvNet (3*3 is the currently most widely used filter size. This is because 3*3 is usually the smallest filter size to do image processing).
 * **pool_size** - The size of the smaller matrix that will be overlaid upon the feature map. In this example, we will use a value of 2, which indicates that our pooling matrix will be a 2x2 matrix.
 
-![](https://github.com/Nithin46/KDM_ICP11/blob/main/Documents/4.png)
+Once done with the hyperparameters, we need to build the model with those. Every Keras model is either built using the Sequential class, which represents a linear stack of layers, or the functional Model class, which is more customizable. We’ll be using the simpler Sequential model since our CNN will be a linear stack of layers. The first layer in any Sequential model must specify the input_shape, so we do so on Conv2D. Once this input shape is specified, Keras will automatically infer the shapes of inputs for later layers. The output Softmax layer has 10 nodes, one for each class.
+
+Before we can begin training, we need to configure the training process. We decide on 3 key factors during the compilation.
+* **The optimizer.** We’ll stick with a pretty good default: the Adam gradient-based optimizer. Keras has many other optimizers you can look into as well.
+*** The loss function**. Since we’re using a Softmax output layer, we’ll use the Cross-Entropy loss. Keras distinguishes between binary_crossentropy (2 classes) and categorical_crossentropy (>2 classes), so we’ll use the latter. See all Keras losses.
+* **A list of metrics**. Since this is a classification problem, we’ll just have Keras report on the accuracy metric.
+
+![](https://github.com/Nithin46/KDM_ICP11/blob/main/Documents/4_N.png)
+
+The next step is Model training. Training a model in Keras used by calling fit() function. Keras expects the training targets to be 10-dimensional vectors since there are 10 nodes in our Softmax output layer. Right now, our train_labels and test_labels arrays contain single integers representing the class for each image. For that, we used "**to_categorical**". It turns our array of class integers into an array of one-hot vectors instead. For example, 2 would become [0, 0, 1, 0, 0, 0, 0, 0, 0, 0] (it’s zero-indexed).
+
 ![](https://github.com/Nithin46/KDM_ICP11/blob/main/Documents/5.png)
 ![](https://github.com/Nithin46/KDM_ICP11/blob/main/Documents/6.png)
+
+**With this model, we achieved an accuracy of 0.5958.**
+
+In the last step, We are displaying the model outcomes with actual values.
+ 
 ![](https://github.com/Nithin46/KDM_ICP11/blob/main/Documents/7.png)
 
 D. Video Link: 
+
 E. Conclusion:
 i. What you have learned from the ICP - In this ICP, I have learned how to build a basic CNN model and finding the Accuracy of the model.
 
