@@ -16,7 +16,7 @@ Key things are:
 * Images are colored in CIFAR-10
 * Each image is 32 x 32 pixel
 
-Then, I've loaded the dataset to Test and Train data. After that, performed normalization on the training & testing images.
+Once loading the data, performed Normalization on that and reduced the pixel values from [0,255] to [-0.5, 0.5]. This will make it easier to train the model.
 
 ![](https://github.com/Nithin46/KDM_ICP11/blob/main/Documents/2.png)
 
