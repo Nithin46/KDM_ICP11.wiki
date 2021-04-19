@@ -57,7 +57,7 @@ In the last step, We are displaying the model outcomes with actual values.
  
 ![](https://github.com/Nithin46/KDM_ICP11/blob/main/Documents/7.png)
 
-### D. Video Link: 
+### D. Video Link: https://youtu.be/HQvp63OTICY
 
 ### E. Conclusion:
 * i. What you have learned from the ICP - In this ICP, I have learned how to build a basic CNN model and finding the Accuracy of the model.
