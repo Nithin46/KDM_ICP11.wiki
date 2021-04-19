@@ -30,7 +30,7 @@ To build a model, I have considered the below hyperparameters.
 
 * **num_filters**- The number of filters is the number of neurons since each neuron performs a different convolution on the input to the layer (more precisely, the neurons' input weights form convolution kernels).
 * **Dropout** - Dropouts are the regularization technique that is used to prevent overfitting in the model. Dropouts are added to randomly switching some percentage of neurons of the network. When the neurons are switched off the incoming and outgoing connection to those neurons is also switched off. This is done to enhance the learning of the model.
-* **filter_size** - It refers to the dimensions of the filter/kernel in the ConvNet (3*3 is the currently most widely used filter size. This is because 3*3 is usually the smallest filter size to do image processing).
+* **filter_size** - It refers to the dimensions of the filter/kernel in the ConvNet (3x3 is the currently most widely used filter size. This is because 3x3 is usually the smallest filter size to do image processing).
 * **pool_size** - The size of the smaller matrix that will be overlaid upon the feature map. In this example, we will use a value of 2, which indicates that our pooling matrix will be a 2x2 matrix.
 
 ![](https://github.com/Nithin46/KDM_ICP11/blob/main/Documents/4.png)
