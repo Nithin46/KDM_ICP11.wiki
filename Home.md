@@ -35,7 +35,7 @@ Once done with the hyperparameters, we need to build the model with those. Every
 
 Before we can begin training, we need to configure the training process. We decide on 3 key factors during the compilation.
 * **The optimizer.** We’ll stick with a pretty good default: the Adam gradient-based optimizer. Keras has many other optimizers you can look into as well.
-*** The loss function**. Since we’re using a Softmax output layer, we’ll use the Cross-Entropy loss. Keras distinguishes between binary_crossentropy (2 classes) and categorical_crossentropy (>2 classes), so we’ll use the latter. See all Keras losses.
+* **The loss function**. Since we’re using a Softmax output layer, we’ll use the Cross-Entropy loss. Keras distinguishes between binary_crossentropy (2 classes) and categorical_crossentropy (>2 classes), so we’ll use the latter. See all Keras losses.
 * **A list of metrics**. Since this is a classification problem, we’ll just have Keras report on the accuracy metric.
 
 ![](https://github.com/Nithin46/KDM_ICP11/blob/main/Documents/4_N.png)
